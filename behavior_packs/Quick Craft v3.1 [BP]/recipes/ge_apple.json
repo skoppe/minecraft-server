@@ -1,0 +1,27 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "dg:eg_apple"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:gold_block"
+      },
+      "B": {
+        "item": "minecraft:apple"
+      }
+    },
+    "result": {
+      "item": "minecraft:enchanted_golden_apple"
+    }
+  }
+}
